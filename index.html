@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TAVORA — discover everyday essentials, smart finds and great deals.">
+  <meta name="theme-color" content="#f68b1f">
+  <title>TAVORA | Discover More. Shop Better.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline">Welcome to TAVORA — everyday finds, all in one place.</div>
+  <header class="site-header">
+    <a class="logo" href="#" aria-label="TAVORA home">TAV<span>O</span>RA</a>
+    <form class="search" id="search-form" role="search">
+      <input id="search-input" type="search" placeholder="Search products, brands and categories..." aria-label="Search products">
+      <button type="submit">Search</button>
+    </form>
+    <a class="help-link" href="mailto:hello@tavora.co.ke">Help & Contact</a>
+  </header>
+  <nav class="nav">
+    <a href="#categories">Shop by Category</a><a href="#deals">Today's Finds</a><a href="#popular">Popular Picks</a><a href="#about">About TAVORA</a>
+  </nav>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE SMART WAY TO DISCOVER</p>
+        <h1>Good finds.<br><span>Better everyday.</span></h1>
+        <p>Explore useful products for your home, lifestyle and everyday needs — all in one simple place.</p>
+        <a class="hero-button" href="#popular">Explore popular picks <b>→</b></a>
+      </div>
+      <div class="hero-art" aria-label="Shopping bags illustration" role="img">
+        <div class="sun"></div><div class="bag bag-one"><i></i></div><div class="bag bag-two"><i></i></div><div class="spark">✦</div><div class="art-note">FIND YOUR<br><strong>FAVOURITE</strong></div>
+      </div>
+    </section>
+    <section class="trust-strip"><div>✓ Carefully selected finds</div><div>⌕ Easy product discovery</div><div>↗ Shop with trusted retailers</div></section>
+    <section id="categories" class="section">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE THE STORE</p><h2>Shop by category</h2></div><span>Find something useful today</span></div>
+      <div class="category-grid">
+        <a class="category cat-home" href="#popular"><span>⌂</span><strong>Home & Kitchen</strong><small>Everyday essentials</small></a>
+        <a class="category cat-tech" href="#popular"><span>⌁</span><strong>Electronics</strong><small>Smart everyday tech</small></a>
+        <a class="category cat-style" href="#popular"><span>✧</span><strong>Fashion</strong><small>Personal style picks</small></a>
+        <a class="category cat-care" href="#popular"><span>❀</span><strong>Beauty & Care</strong><small>Feel-good essentials</small></a>
+        <a class="category cat-life" href="#popular"><span>☼</span><strong>Lifestyle</strong><small>Little things that help</small></a>
+      </div>
+    </section>
+    <section id="deals" class="deal-banner"><div><p class="eyebrow">THE TAVORA EDIT</p><h2>Useful finds for<br>everyday living.</h2><p>Browse hand-picked ideas and discover something new.</p></div><a href="#popular">Browse the picks →</a></section>
+    <section id="popular" class="section">
+      <div class="section-heading"><div><p class="eyebrow">A GOOD PLACE TO START</p><h2>Popular picks</h2></div><span id="result-count">A few ideas to explore</span></div>
+      <div class="catalogue-tools"><label class="sr-only" for="sort-select">Sort products</label><select id="sort-select"><option value="featured">Sort: Featured</option><option value="az">Name: A to Z</option></select></div>
+      <div id="product-grid" class="product-grid" aria-live="polite"></div>
+      <p class="catalogue-note">Product details and availability can change. Always confirm the final price, delivery and terms on the retailer's website before purchasing.</p>
+    </section>
+    <section id="about" class="about"><div><p class="eyebrow">A LITTLE ABOUT US</p><h2>Discover more.<br>Shop better.</h2></div><p>TAVORA is a product discovery storefront built to make finding useful everyday items simpler. We help you explore products and, where available, continue to the retailer to complete your purchase.</p></section>
+  </main>
+  <footer><a class="logo footer-logo" href="#">TAV<span>O</span>RA</a><p>Discover More. Shop Better.</p><div class="footer-links"><a href="mailto:hello@tavora.co.ke">Contact</a><a href="#about">About</a><a href="#disclosure">Disclosure</a></div><p id="disclosure" class="disclosure">Disclosure: TAVORA may earn a commission from qualifying purchases through approved affiliate links. This does not change the price you pay. Retailer links will be displayed only when approved and verified.</p><small>© <span id="year"></span> TAVORA. All rights reserved.</small></footer>
+  <script src="products.js"></script><script src="app.js"></script>
+</body>
+</html>
